@@ -1,11 +1,5 @@
 const Text = () => {
-  return (
-    <div>
-
-    </div>
-  );
+  return <div></div>;
 };
 
-export {
-  Text
-};
+export { Text };
