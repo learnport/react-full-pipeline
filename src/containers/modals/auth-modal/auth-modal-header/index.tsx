@@ -1,8 +1,8 @@
-import { useEffect } from 'react';
-import moment from 'moment/moment';
-import { ButtonDefault } from '@/components/buttons/button-default';
-import { Text } from '@/components/text/title';
 import './style.css';
+import { Text } from '@/components/text/title';
+import { useEffect } from 'react';
+import { ButtonDefault } from '@/components/buttons/button-default';
+import moment from 'moment/moment';
 
 
 const AuthModalHeader = () => {
