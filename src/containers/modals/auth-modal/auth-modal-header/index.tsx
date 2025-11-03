@@ -6,6 +6,7 @@ import './style.css';
 const AuthModalHeader = () => {
   return (
     <div>
+      <div>1213</div>
       <Text />
       <ButtonDefault text="Submit" onClick={() => alert(1)} />
       <time>{moment(Date.now()).format()}</time>

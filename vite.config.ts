@@ -1,13 +1,19 @@
 import react from '@vitejs/plugin-react';
 import * as path from 'node:path';
-import { defineConfig } from 'vite';
+import { defineConfig as viteDefine } from 'vite';
+import { defineConfig as vitestDefine } from 'vitest/config';
 
-// https://vite.dev/config/
-export default defineConfig({
+const viteConfig = viteDefine({
   plugins: [react()],
-  resolve: {
-    alias: {
-      '@': path.resolve(__dirname, './src')
-    }
-  }
+  resolve: { alias: { '@': path.resolve(__dirname, './src') } },
 });
+
+const vitestConfig = vitestDefine({
+  test: {
+    globals: true,
+    environment: 'happy-dom',
+    setupFiles: './src/setup-tests.ts',
+  },
+});
+
+export default { ...viteConfig, ...vitestConfig };
